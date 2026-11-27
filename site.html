@@ -1,0 +1,72 @@
+<title>Nadide'nin Pony Atölyesi</title>
+  <meta name="theme-color" content="#1c0a12">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/"
+    }
+  }
+  </script>
+<style>html,body{height:100%;margin:0;background:#1c0a12}</style>
+<div id="app">
+    <canvas id="gl"></canvas>
+
+    <div id="overlay">
+      <div id="hint" class="hint hidden"><div class="hint-inner"></div></div>
+      <div id="topHint" class="top-hint hidden"></div>
+    </div>
+
+    <div id="builder" class="builder">
+      <button id="backBtn" class="pill-btn back-btn" type="button">← Masaya dön</button>
+      <div id="nameTag" class="name-tag">
+        <span class="label">Yeni oyuncak</span><span class="name"></span>
+        <div id="stepDots" class="step-dots"></div>
+      </div>
+      <div id="stepHint" class="step-hint"></div>
+      <div class="step-nav">
+        <button id="prevBtn" class="pill-btn" type="button">← Geri</button>
+        <button id="nextBtn" class="pill-btn primary" type="button" disabled>İleri →</button>
+      </div>
+    </div>
+
+    <div id="partTip" class="part-tip hidden"></div>
+
+    <div id="actions" class="actions hidden">
+      <button id="photoBtn" class="pill-btn" type="button">📷 Fotoğrafını kaydet</button>
+      <button id="newPonyBtn" class="pill-btn primary" type="button">Yeni pony yap ➕</button>
+    </div>
+
+    <div id="birthday" class="birthday hidden" role="status">
+      <div class="bd-text"></div>
+      <div class="bd-sub"></div>
+    </div>
+
+    <canvas id="smoke" aria-hidden="true"></canvas>
+    <canvas id="confetti" aria-hidden="true"></canvas>
+    <div id="flash"></div>
+
+    <div id="photoView" class="photo-view hidden">
+      <div class="pv-card">
+        <img alt="Pony masası fotoğrafı">
+        <p>Fotoğrafın hazır! Resme sağ tıklayıp (telefonda basılı tutup) kaydedebilirsin.</p>
+        <button class="pill-btn close" type="button">Kapat</button>
+      </div>
+    </div>
+
+    <div id="ui">
+      <button id="muteBtn" class="round-btn" type="button" aria-label="Sesi kapat">🔊</button>
+      <button id="replayBtn" class="round-btn second" type="button" aria-label="Hediyeyi yeniden aç">🎁</button>
+    </div>
+
+    <div id="loader">
+      <div class="txt">Atölye hazırlanıyor</div>
+      <div class="bar"><i></i></div>
+    </div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
